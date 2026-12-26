@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wo ist die AIDAstella?</title>
+  <meta name="description" content="Zeigt, wo die AIDAstella gerade ist und welchen Hafen sie als Nächstes anläuft.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="AIDAstella">
+  <link rel="preload" href="vendor/overpass.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="lage" aria-live="polite">
+      <h1 id="titel">Die AIDAstella wird gesucht</h1>
+      <p id="naechstes"></p>
+      <p id="hinweis" hidden></p>
+    </header>
+
+    <section class="karte" aria-label="Karte">
+      <div id="karte"></div>
+      <div class="kartenknoepfe">
+        <button type="button" id="zum-schiff">Zum Schiff</button>
+        <button type="button" id="ganze-reise">Ganze Reise</button>
+      </div>
+    </section>
+
+    <section class="details">
+      <p id="quelle"></p>
+
+      <div class="uhren">
+        <div><span>Beim Schiff</span><time id="uhr-schiff"></time><span id="tag-schiff"></span></div>
+        <div><span>Bei uns</span><time id="uhr-hier"></time><span id="tag-hier"></span></div>
+      </div>
+
+      <p id="countdown"></p>
+
+      <div id="plan"></div>
+
+      <footer>
+        <p><a id="vesselfinder" target="_blank" rel="noopener">Schiff auf vesselfinder.com ansehen</a></p>
+        <p>Der Fahrplan kann sich durch Wetter oder die Reederei ändern. Die Linie auf der Karte zeigt den ungefähren Weg.</p>
+        <p>Schiffspositionen: <a href="https://openwaters.io/ais/faq/license/" target="_blank" rel="noopener">Open Waters AIS</a> (Freiwilligendaten unter <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL</a>) und <a href="https://www.aishub.net" target="_blank" rel="noopener">AISHub contributors</a>. Karte: Natural Earth, Leaflet. Private Seite, nicht von AIDA Cruises.</p>
+      </footer>
+    </section>
+  </main>
+  <script src="vendor/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

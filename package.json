@@ -1,0 +1,9 @@
+{
+  "name": "aidastella-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "routen": "node tools/routen.mjs",
+    "test": "node --test tools/logik.test.mjs"
+  }
+}
