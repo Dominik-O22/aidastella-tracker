@@ -269,6 +269,7 @@ function planZeichnen(l) {
         ? `${F.uhr.format(an)} Uhr bis ${F.tag.format(ab)}, ${F.uhr.format(ab)} Uhr`
         : `${F.uhr.format(an)} bis ${F.uhr.format(ab)} Uhr`),
     );
+    if (h.hinweis) rechts.append(teil('span', 'marke', h.hinweis));
     if (da) rechts.append(teil('span', 'marke', 'Hier ist das Schiff'));
     else if (i === l.naechster) rechts.append(teil('span', 'marke', 'Nächster Hafen'));
     knopf.append(teil('span', 'wann', F.kurz.format(an).replace(',', '')), rechts);

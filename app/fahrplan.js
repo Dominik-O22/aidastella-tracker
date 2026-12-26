@@ -7,6 +7,7 @@ export const schiff = { name: 'AIDAstella', mmsi: 247322800, imo: 9601132 };
 // Wann die Reise der Familie beginnt und endet (für "noch 9 Tage" und "Reisetag 5 von 22").
 export const reise = { von: '2027-01-04', bis: '2027-01-25' };
 
+// hinweis erscheint in der Hafenliste unter den Uhrzeiten.
 // wo/wohin nur, wenn "in Penang" oder "nach Penang" nicht passt.
 export const haefen = [
   { id: 'penang', name: 'Penang', land: 'Malaysia', pos: [5.418, 100.347], an: '2026-12-26T10:00+08:00', ab: '2026-12-26T18:30+08:00' },
@@ -14,7 +15,7 @@ export const haefen = [
   { id: 'langkawi', name: 'Langkawi', wo: 'vor Langkawi', land: 'Malaysia', pos: [6.262, 99.73], an: '2026-12-28T09:00+08:00', ab: '2026-12-28T17:00+08:00' },
   { id: 'portklang', name: 'Port Klang', land: 'Malaysia', pos: [2.975, 101.345], an: '2026-12-29T10:00+08:00', ab: '2026-12-29T20:00+08:00' },
   { id: 'singapur1', name: 'Singapur', land: 'Singapur', pos: [1.267, 103.862], an: '2026-12-30T11:00+08:00', ab: '2027-01-01T03:00+08:00' },
-  { id: 'laemchabang', name: 'Laem Chabang', land: 'Thailand, bei Bangkok', pos: [13.08, 100.88], an: '2027-01-03T09:00+07:00', ab: '2027-01-05T16:00+07:00' },
+  { id: 'laemchabang', name: 'Laem Chabang', land: 'Thailand, bei Bangkok', hinweis: 'Boarding am Montag, 4. Januar', pos: [13.08, 100.88], an: '2027-01-03T09:00+07:00', ab: '2027-01-05T16:00+07:00' },
   { id: 'phumy', name: 'Phu My', land: 'Vietnam, bei Ho-Chi-Minh-Stadt', pos: [10.54, 107.03], an: '2027-01-07T08:00+07:00', ab: '2027-01-07T19:00+07:00' },
   { id: 'danang', name: 'Da Nang', land: 'Vietnam', pos: [16.123, 108.215], an: '2027-01-09T08:00+07:00', ab: '2027-01-10T14:00+07:00' },
   { id: 'halong', name: 'Halong-Bucht', wo: 'in der Halong-Bucht', wohin: 'in die Halong-Bucht', land: 'Vietnam', pos: [20.95, 107.05], an: '2027-01-11T10:00+07:00', ab: '2027-01-12T18:00+07:00' },
